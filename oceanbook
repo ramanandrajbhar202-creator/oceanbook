@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OceanBook</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: linear-gradient(to right, #00c6ff, #0072ff);
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 20px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 3rem;
+        }
+        p {
+            font-size: 1.2rem;
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background-color: white;
+            color: #0072ff;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+        a:hover {
+            background-color: #ffcc00;
+            color: black;
+        }
+        footer {
+            margin-top: 50px;
+            padding: 15px;
+            background: rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🌊 OceanBook</h1>
+        <p>Your Digital Library</p>
+    </header>
+
+    <main>
+        <h2>📘 Download My Book</h2>
+        <p>Click the button below to open or download the PDF book.</p>
+        <a href=""C:\Users\DELL\Desktop\oceanbook\Dsa.pdf"" target="_blank">📥 DSA BOOK pdf</a>
+        <a href=""C:\Users\DELL\Desktop\oceanbook"" target="_blank">📥 PYTHON BOOK pdf</a>
+        <a href=""C:\Users\DELL\Desktop\oceanbook\the-complete-reference-html-css-fifth-edition.pdf"" target="_blank">📥 HTML CSS BOOK pdf</a>
+    </main>
+
+    <footer>
+        <p>© 2025 OceanBook | All Rights Reserved</p>
+    </footer>
+</body>
+</html>
